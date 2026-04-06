@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="500" zoomAndPan="magnify" viewBox="0 0 375 123.60157" height="164.80209" preserveAspectRatio="xMidYMid" version="1.0" id="svg12424" sodipodi:docname="ISO 3864-1 Mandatory Example B002.svg">
+  <sodipodi:namedview id="namedview12426" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" showgrid="false" />
+  <defs id="defs11968">
+    <clipPath id="fb3373cc75">
+      <path d="M 0,125.69922 H 375 V 249.30078 H 0 Z m 0,0" clip-rule="nonzero" id="path11956" />
+    </clipPath>
+    <clipPath id="3c54a22ee8">
+      <path d="M 0.0078125,125.69922 H 374.99219 V 249.29687 H 0.0078125 Z m 0,0" clip-rule="nonzero" id="path11959" />
+    </clipPath>
+    <clipPath id="b410c75c79">
+      <path d="m 126.29297,133.89844 h 240.5 v 107.20312 h -240.5 z m 0,0" clip-rule="nonzero" id="path11962" />
+    </clipPath>
+    <clipPath id="1ee1b047b5">
+      <path d="M 9.300781,133.89844 H 116.55078 v 107.25 H 9.300781 Z m 0,0" clip-rule="nonzero" id="path11965" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fb3373cc75)" id="g11972" transform="translate(0,-125.69921)">
+    <path fill="#ffffff" d="M 0,125.69922 H 375.15234 V 249.30078 H 0 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path11970" />
+  </g>
+  <g clip-path="url(#3c54a22ee8)" id="g11976" transform="translate(0,-125.69921)">
+    <path stroke-linecap="butt" transform="matrix(0.75,0,0,0.75,0.00795038,125.69853)" fill="none" stroke-linejoin="miter" d="M -1.83839e-4,9.21339e-4 H 499.97902 V 164.79781 H -1.83839e-4 Z m 0,0" stroke="#000000" stroke-width="8" stroke-opacity="1" stroke-miterlimit="4" id="path11974" />
+  </g>
+  <g clip-path="url(#b410c75c79)" id="g11980" transform="translate(0,-125.69921)">
+    <path fill="#24578e" d="M 126.29297,133.89844 H 366.66406 V 241.10156 H 126.29297 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path11978" />
+  </g>
+  <g clip-path="url(#1ee1b047b5)" id="g11984" transform="translate(0,-125.69921)">
+    <path fill="#24578e" d="m 116.55078,187.52344 c 0,-29.61719 -24.011718,-53.625 -53.624999,-53.625 -29.617187,0 -53.625,24.00781 -53.625,53.625 0,29.61718 24.007813,53.625 53.625,53.625 29.613281,0 53.624999,-24.00782 53.624999,-53.625" fill-opacity="1" fill-rule="evenodd" id="path11982" />
+  </g>
+  <path fill="#ffffff" d="m 92.808594,49.089848 h 12.839846 c 1.20312,4.03516 1.85156,8.3086 1.85156,12.73438 0,2.3164 -0.17969,4.62109 -0.53516,6.91406 H 92.808594 Z m -72.765625,0.52735 c -1.132813,3.98828 -1.699219,8.05859 -1.695313,12.20703 0,2.14062 0.152344,4.26953 0.457032,6.38672 h 15.9375 v 3.5039 h 11.019531 l 3.273437,-3.5039 h 9.632813 c 0.1875,0 0.367187,-0.0391 0.539062,-0.10938 0.171875,-0.0742 0.324219,-0.17578 0.457031,-0.30859 0.132813,-0.12891 0.234376,-0.28125 0.308594,-0.45703 0.07031,-0.17188 0.105469,-0.35157 0.105469,-0.53907 v -15.76953 c 0,-0.1875 -0.03516,-0.36719 -0.105469,-0.53906 -0.07422,-0.17188 -0.175781,-0.32422 -0.308594,-0.45703 -0.132812,-0.13281 -0.285156,-0.23438 -0.457031,-0.3086 -0.171875,-0.0703 -0.351562,-0.10546 -0.539062,-0.10546 h -9.632813 l -3.273437,-3.50782 H 34.742188 v 3.50782 z m 47.3125,-3.65625 h 21.835937 c 1.117188,0 2.035156,0.91406 2.035156,2.03515 v 21.83203 c 0,1.1211 -0.917968,2.03516 -2.035156,2.03516 H 67.355469 c -1.117188,0 -2.035157,-0.91406 -2.035157,-2.03516 v -21.83203 c 0,-1.12109 0.917969,-2.03515 2.035157,-2.03515 z m 17.035156,6.83203 v 12.23828 H 72.15625 v -12.23828 z m -1.246094,1.24609 h -9.742187 v 9.74609 h 9.742187 z m -46.347656,-5.77344 h 2.472656 v 21.29688 h -2.472656 z m 13.898437,5.28516 h 6.214844 v 10.51172 h -6.214844 z m -8.652343,22.30469 17.875,11.09375 -17.753907,11.01953 -1.628906,-2.65625 11.171875,-6.80469 H 27.097656 v -3.11719 h 24.609375 l -11.296875,-6.8789 z m 41.734375,0 -17.878906,11.09375 17.753906,11.01953 1.628906,-2.65625 -11.171875,-6.80469 H 98.71875 v -3.11719 H 74.109375 l 11.296875,-6.8789 z m 0,0" fill-opacity="1" fill-rule="evenodd" id="path11986" />
+  <g transform="translate(0,-125.69921)"><text x="138.31" y="163.92" fill="#ffffff" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="20.37px" font-weight="bold">Staplerfahrer:</text></g><g transform="translate(0,-125.69921)"><text x="138.31" y="191.79" fill="#ffffff" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="20.37px" font-weight="bold">Sicherheitsgurte</text></g><g transform="translate(0,-125.69921)"><text x="138.31" y="219.66" fill="#ffffff" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="20.37px" font-weight="bold">anlegen</text></g></svg>

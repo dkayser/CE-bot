@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="419.59375" zoomAndPan="magnify" viewBox="0 0 314.69531 374.9961" height="499.99481" preserveAspectRatio="xMidYMid" version="1.0" id="svg628" sodipodi:docname="ISO 3864-1  Warning Example A001.svg">
+  <sodipodi:namedview id="namedview630" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" showgrid="false" />
+  <defs id="defs396">
+    <clipPath id="f1e88005fa">
+      <path d="M 30.152344,0 H 344.84766 V 375 H 30.152344 Z m 0,0" clip-rule="nonzero" id="path384" />
+    </clipPath>
+    <clipPath id="0cd6c7969c">
+      <path d="M 30.152344,0.00390625 H 344.83594 V 374.99609 H 30.152344 Z m 0,0" clip-rule="nonzero" id="path387" />
+    </clipPath>
+    <clipPath id="5e26be7f7a">
+      <path d="M 47.832031,13.582031 H 330.58203 V 261 H 47.832031 Z m 0,0" clip-rule="nonzero" id="path390" />
+    </clipPath>
+    <clipPath id="c47d2096ad">
+      <path d="M 47.832031,276.80078 H 330.91016 v 84.61719 H 47.832031 Z m 0,0" clip-rule="nonzero" id="path393" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#f1e88005fa)" id="g400" transform="translate(-30.152343)">
+    <path fill="#ffffff" d="M 30.152344,0 H 344.84766 V 374.92578 H 30.152344 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path398" />
+  </g>
+  <g clip-path="url(#0cd6c7969c)" id="g404" transform="translate(-30.152343)">
+    <path stroke-linecap="butt" transform="matrix(0.75,0,0,0.75,30.153881,0.00514616)" fill="none" stroke-linejoin="miter" d="M -0.00204924,-0.00165321 H 419.57613 V 499.98799 H -0.00204924 Z m 0,0" stroke="#000000" stroke-width="8" stroke-opacity="1" stroke-miterlimit="4" id="path402" />
+  </g>
+  <path fill="#f6bd16" d="M 159.21875,21.128906 293.20703,253.25 H 25.230469 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path406" />
+  <g clip-path="url(#5e26be7f7a)" id="g410" transform="translate(-30.152343)">
+    <path stroke-linecap="butt" transform="matrix(0.471791,0,0,0.471791,47.834111,13.58171)" fill="none" stroke-linejoin="round" d="M 299.99903,15.99689 583.99798,507.99624 H 16.000081 Z m 0,0" stroke="#000000" stroke-width="32" stroke-opacity="1" stroke-miterlimit="4" id="path408" />
+  </g>
+  <path fill="#000000" d="M 148.83985,90.957031 125.25,174.46094 l 36.32813,-19.33985 -8.96485,56.14063 -7.54687,-10.37891 7.07422,33.96875 19.34375,-28.77734 -10.85156,6.60156 21.23046,-77.37109 -37.74218,20.28515 27.83593,-64.632809" fill-opacity="1" fill-rule="nonzero" id="path412" />
+  <g clip-path="url(#c47d2096ad)" id="g416" transform="translate(-30.152343)">
+    <path fill="#f6bd16" d="M 47.832031,276.80078 H 330.76562 v 84.61719 H 47.832031 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path414" />
+  </g>
+  <g transform="translate(-30.152343)"><text x="189.30" y="308.96" fill="#000000" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="22.85px" font-weight="bold" text-anchor="middle">HOCHSPANNUNG</text></g><g transform="translate(-30.152343)"><text x="189.30" y="337.73" fill="#000000" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="22.85px" font-weight="bold" text-anchor="middle">LEBENSGEFAHR</text></g></svg>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="500" zoomAndPan="magnify" viewBox="0 0 375 123.04686" height="164.06248" preserveAspectRatio="xMidYMid" version="1.0" id="svg3168" sodipodi:docname="ISO 3864-1 Evacuation_safety Example B002.svg">
+  <sodipodi:namedview id="namedview3170" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" showgrid="false" />
+  <defs id="defs3070">
+    <clipPath id="e05febaa0c">
+      <path d="M 113.58984,126.03125 H 375 V 249.07812 H 113.58984 Z m 0,0" clip-rule="nonzero" id="path3055" />
+    </clipPath>
+    <clipPath id="058455ed88">
+      <path d="M 113.58984,126.03516 H 374.98828 V 249.03125 H 113.58984 Z m 0,0" clip-rule="nonzero" id="path3058" />
+    </clipPath>
+    <clipPath id="713b898124">
+      <path d="M 0.898438,126.92969 H 122.14844 v 121.25 H 0.898438 Z m 0,0" clip-rule="nonzero" id="path3061" />
+    </clipPath>
+    <clipPath id="d3922013cc">
+      <path d="m 0,126.03125 h 123 v 123 H 0 Z m 0,0" clip-rule="nonzero" id="path3064" />
+    </clipPath>
+    <clipPath id="9362379018">
+      <path d="m 0,126.03125 h 375 v 123 H 0 Z m 0,0" clip-rule="nonzero" id="path3067" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#e05febaa0c)" id="g3074" transform="translate(0,-126.03125)">
+    <path fill="#008855" d="M 113.58984,126.03125 H 375.06641 V 249.07812 H 113.58984 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path3072" />
+  </g>
+  <g clip-path="url(#058455ed88)" id="g3078" transform="translate(0,-126.03125)">
+    <path stroke-linecap="butt" transform="matrix(0.75,0,0,0.75,113.59078,126.03376)" fill="none" stroke-linejoin="miter" d="M -0.00124545,0.00186524 H 348.53003 V 164.05396 H -0.00124545 Z m 0,0" stroke="#ffffff" stroke-width="26" stroke-opacity="1" stroke-miterlimit="4" id="path3076" />
+  </g>
+  <g clip-path="url(#713b898124)" id="g3082" transform="translate(0,-126.03125)">
+    <path fill="#ffffff" d="m 0,126.03125 h 123 v 123 H 0 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path3080" />
+  </g>
+  <path fill="#008855" d="M 3.074219,3.0742187 H 119.92578 V 119.92578 H 3.074219 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path3084" />
+  <path fill="#ffffff" d="m 46.125,15.374999 h 30.75 V 107.625 h -30.75 z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path3086" />
+  <path fill="#ffffff" d="m 15.375,46.124999 h 92.25 v 30.75 h -92.25 z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path3088" />
+  <g clip-path="url(#d3922013cc)" id="g3092" transform="translate(0,-126.03125)">
+    <path stroke-linecap="butt" transform="matrix(0.75,0,0,0.75,4.5e-6,126.03122)" fill="none" stroke-linejoin="miter" d="M -6e-6,3.61014e-5 V 164.06255 H 164.0625 V 3.61014e-5 H -6e-6" stroke="#ffffff" stroke-width="26" stroke-opacity="1" stroke-miterlimit="4" id="path3090" />
+  </g>
+  <g clip-path="url(#9362379018)" id="g3096" transform="translate(0,-126.03125)">
+    <path stroke-linecap="butt" transform="matrix(0.75,0,0,0.75,8.97035e-6,126.03122)" fill="none" stroke-linejoin="miter" d="M -1.19605e-5,3.61014e-5 H 500.00002 V 164.06255 H -1.19605e-5 Z m 0,0" stroke="#000000" stroke-width="4" stroke-opacity="1" stroke-miterlimit="4" id="path3094" />
+  </g>
+  <g transform="translate(0,-126.03125)"><text x="126.66" y="197.40" fill="#ffffff" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="36.91px" font-weight="bold">Erste Hilfe</text></g></svg>

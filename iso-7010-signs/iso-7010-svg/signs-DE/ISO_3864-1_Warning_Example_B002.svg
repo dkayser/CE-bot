@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="500" zoomAndPan="magnify" viewBox="0 0 375 123.60157" height="164.80209" preserveAspectRatio="xMidYMid" version="1.0" id="svg13589" sodipodi:docname="ISO 3864-1 Warning Example B002.svg">
+  <sodipodi:namedview id="namedview13591" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" showgrid="false" />
+  <defs id="defs13301">
+    <clipPath id="343fcebe8a">
+      <path d="M 0,125.69922 H 375 V 249.30078 H 0 Z m 0,0" clip-rule="nonzero" id="path13289" />
+    </clipPath>
+    <clipPath id="26ac12fe40">
+      <path d="M 0.0078125,125.69922 H 374.99219 V 249.29687 H 0.0078125 Z m 0,0" clip-rule="nonzero" id="path13292" />
+    </clipPath>
+    <clipPath id="e3950d18af">
+      <path d="M 140.50781,133.89844 H 366.79297 V 241.10156 H 140.50781 Z m 0,0" clip-rule="nonzero" id="path13295" />
+    </clipPath>
+    <clipPath id="5ae837849f">
+      <path d="M 9.300781,133.89844 H 132.30078 v 107.25 H 9.300781 Z m 0,0" clip-rule="nonzero" id="path13298" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#343fcebe8a)" id="g13305" transform="translate(0,-125.69921)">
+    <path fill="#ffffff" d="M 0,125.69922 H 375.15234 V 249.30078 H 0 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path13303" />
+  </g>
+  <g clip-path="url(#26ac12fe40)" id="g13309" transform="translate(0,-125.69921)">
+    <path stroke-linecap="butt" transform="matrix(0.75,0,0,0.75,0.00795038,125.69847)" fill="none" stroke-linejoin="miter" d="M -1.83839e-4,0.00100134 H 499.97902 V 164.79789 H -1.83839e-4 Z m 0,0" stroke="#000000" stroke-width="8" stroke-opacity="1" stroke-miterlimit="4" id="path13307" />
+  </g>
+  <g clip-path="url(#e3950d18af)" id="g13313" transform="translate(0,-125.69921)">
+    <path fill="#f6bd16" d="M 140.50781,133.89844 H 366.64062 V 241.10156 H 140.50781 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path13311" />
+  </g>
+  <path fill="#f6bd16" d="M 122.03125,108.21876 70.839844,19.437508 19.644531,108.21876 Z m 0,0" fill-opacity="1" fill-rule="evenodd" id="path13315" />
+  <g clip-path="url(#5ae837849f)" id="g13319" transform="translate(0,-125.69921)">
+    <path fill="#000000" d="m 128.71484,241.27734 c 1.96094,0 3.51953,-1.55859 3.51953,-3.48047 0,-0.71093 -0.22265,-1.3789 -0.57812,-1.96093 L 73.734375,135.45703 C 73.113281,134.47656 72,133.89844 70.839844,133.89844 c -1.160156,0 -2.273438,0.57812 -2.941406,1.55859 l -57.875,100.37891 c -0.355469,0.58203 -0.582032,1.25 -0.582032,1.96093 0,1.92188 1.5625,3.48047 3.523438,3.48047 z m -6.68359,-7.35937 -51.191406,-88.78125 -51.195313,88.78125 z m 0,0" fill-opacity="1" fill-rule="evenodd" id="path13317" />
+  </g>
+  <path fill="#000000" d="m 54.140625,59.003908 -7.183594,25.3086 10.738281,-5.96875 -2.347656,16.91406 -2.277344,-3.15234 1.808594,10.808592 6.4375,-9.402342 -3.351562,2.14843 6.5,-23.83593 -11.808594,6.58593 8.660156,-19.40625 z m 52.714845,41.753912 -23.988282,-14.785162 8.605468,-0.41406 -8.511718,-3.6875 12.738281,-5.08984 -13.660157,-1.17969 7.492188,-6.16016 -9.339844,1.64844 7.691406,-11.5 -13.015624,3.89844 6.972656,-14.26953 -11.589844,6.67187 3.6875,-14.26953 -9.394531,8.09375 -0.394531,-8.0664 -3.621094,13.51171 6.035156,-1.32031 -1.953125,9.64844 7.6875,-3.48828 -3.894531,10.15625 9.539062,-2.8711 -6.253906,8.73047 7.585938,3.28516 -6.054688,3.28516 7.078125,6.5664 -8.917969,-1.63672 3.6875,4.92188 -6.789062,-0.21875 4.328125,10.695312 0.71875,-7.292972 14.96875,5.750002 -9.222657,-9.132812 z m 0,0" fill-opacity="1" fill-rule="evenodd" id="path13321" />
+  <g transform="translate(0,-125.69921)"><text x="151.81" y="163.92" fill="#000000" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="20.37px" font-weight="bold">Gefahr durch</text></g><g transform="translate(0,-125.69921)"><text x="151.81" y="191.79" fill="#000000" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="20.37px" font-weight="bold">Lichtbogen und</text></g><g transform="translate(0,-125.69921)"><text x="151.81" y="219.66" fill="#000000" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="20.37px" font-weight="bold">Druckwelle</text></g></svg>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="419.59375" zoomAndPan="magnify" viewBox="0 0 314.69531 374.9961" height="499.99481" preserveAspectRatio="xMidYMid" version="1.0" id="svg9222" sodipodi:docname="ISO 3864-1 Warning Example A004.svg">
+  <sodipodi:namedview id="namedview9224" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" showgrid="false" />
+  <defs id="defs8978">
+    <clipPath id="47f8f9e23c">
+      <path d="M 30.152344,0 H 344.84766 V 375 H 30.152344 Z m 0,0" clip-rule="nonzero" id="path8966" />
+    </clipPath>
+    <clipPath id="6f4932191b">
+      <path d="M 30.152344,0.00390625 H 344.83594 V 374.99609 H 30.152344 Z m 0,0" clip-rule="nonzero" id="path8969" />
+    </clipPath>
+    <clipPath id="29d0181a10">
+      <path d="M 47.832031,276.80078 H 330.91016 v 84.61719 H 47.832031 Z m 0,0" clip-rule="nonzero" id="path8972" />
+    </clipPath>
+    <clipPath id="0801c9ad39">
+      <path d="M 47.832031,13.582031 H 330.58203 V 261 H 47.832031 Z m 0,0" clip-rule="nonzero" id="path8975" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#47f8f9e23c)" id="g8982" transform="translate(-30.152343)">
+    <path fill="#ffffff" d="M 30.152344,0 H 344.84766 V 374.92578 H 30.152344 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path8980" />
+  </g>
+  <g clip-path="url(#6f4932191b)" id="g8986" transform="translate(-30.152343)">
+    <path stroke-linecap="butt" transform="matrix(0.75,0,0,0.75,30.153881,0.00514616)" fill="none" stroke-linejoin="miter" d="M -0.00204924,-0.00165321 H 419.57613 V 499.98799 H -0.00204924 Z m 0,0" stroke="#000000" stroke-width="8" stroke-opacity="1" stroke-miterlimit="4" id="path8984" />
+  </g>
+  <g clip-path="url(#29d0181a10)" id="g8990" transform="translate(-30.152343)">
+    <path fill="#f6bd16" d="M 47.832031,276.80078 H 330.76562 v 84.61719 H 47.832031 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path8988" />
+  </g>
+  <g clip-path="url(#0801c9ad39)" id="g8994" transform="translate(-30.152343)">
+    <path fill="#000000" d="M 329.44922,249.10547 195.71094,17.351562 c -1.36719,-2.355468 -3.86328,-3.769531 -6.55078,-3.769531 -2.6875,0 -5.1836,1.460938 -6.55079,3.769531 L 48.871094,249.10547 c -1.367188,2.35937 -1.367188,5.23437 0,7.54297 1.367187,2.35937 3.863281,3.77343 6.550781,3.77343 H 322.89844 c 2.6875,0 5.18359,-1.46093 6.55078,-3.77343 1.36719,-2.35547 1.36719,-5.23047 0,-7.54297 z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path8992" />
+  </g>
+  <path fill="#f6bd16" d="M 38.417969,245.30078 159.05469,37.171875 279.69532,245.30078 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path8996" />
+  <path stroke-linecap="butt" fill="none" stroke-linejoin="miter" d="m 160.60922,76.628852 c 0,0 14.13283,22.765609 -9.98438,33.953098 -9.44142,4.3789 -22.09768,7.68359 -10.91407,29.24998" stroke="#000000" stroke-width="4.17506" stroke-opacity="1" stroke-miterlimit="4" id="path8998" />
+  <path stroke-linecap="butt" fill="none" stroke-linejoin="miter" d="m 151.58187,93.613216 c 1.07813,11.457024 24.57814,8.167964 25.46486,21.968734 0.87891,13.66014 -17.03516,15.0078 -28.02346,14.01952 -34.38675,-3.08985 -25.78908,14.70702 -6.92579,11.20311" stroke="#000000" stroke-width="4.17506" stroke-opacity="1" stroke-miterlimit="4" id="path9000" />
+  <path fill="#000000" d="m 172.0625,150.22656 v 7.50781 h -32.60156 v -7.3789 H 126.1211 v 7.3789 h -15.94922 v 56.41407 h 44.78125 c 1.32812,1.46484 3.0039,3.3164 3.91015,5.74218 2.4961,6.67579 11.66016,9.01954 19.76563,8.76563 22.35547,-0.70313 14.25391,1.4375 25.69922,3.38672 8.18359,1.39844 7.47265,6.0625 30.48437,3.94531 5.8711,-0.54297 9.32813,-4.19141 8.90625,-8.05078 -1.04297,-9.54688 -11.00781,-4.61719 -11.02343,-14.68359 -0.0117,-7.59375 -2.66016,-9.94141 -8.1875,-9.87891 -15.76954,0.17969 -17.73829,1.51562 -18.4961,-11.02344 -0.004,0.008 -0.0117,0.0117 -0.0156,0.0156 v -34.63282 h -0.31641 c -0.24609,-5.19921 -1.67187,-5.35937 -4.64453,-5.35937 H 187.4219 c -2.13281,0.11328 -2.5586,-2.14844 -2.5586,-2.14844 z m -56.59765,13.34766 h 80.03906 v 44.75 h -80.03906 z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path9002" />
+  <path fill="#000000" d="m 174.35157,173.54297 h 17.51562 v 5.12109 h -17.51562 z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path9004" />
+  <path fill="#000000" d="m 125.4375,167.34375 v 6.20312 H 119.25 v 5.125 h 6.1875 v 6.1875 h 5.1211 v -6.1875 h 6.19922 v -5.125 h -6.19922 v -6.20312 z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path9006" />
+  <g transform="translate(-30.152343)"><text x="189.30" y="308.96" fill="#000000" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="22.85px" font-weight="bold" text-anchor="middle">Batterien werden</text></g><g transform="translate(-30.152343)"><text x="189.30" y="337.73" fill="#000000" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="22.85px" font-weight="bold" text-anchor="middle">geladen</text></g></svg>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="500" zoomAndPan="magnify" viewBox="0 0 375 123.10155" height="164.13541" preserveAspectRatio="xMidYMid" version="1.0" id="svg10689" sodipodi:docname="ISO 3864-1 Fire safety example B005.svg">
+  <sodipodi:namedview id="namedview10691" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" showgrid="false" />
+  <defs id="defs10527">
+    <clipPath id="36e7b29a17">
+      <path d="m 0,126.03125 h 123 v 123 H 0 Z m 0,0" clip-rule="nonzero" id="path10512" />
+    </clipPath>
+    <clipPath id="f185a9a3f5">
+      <path d="M 113.58984,126.03125 H 375 V 249.07812 H 113.58984 Z m 0,0" clip-rule="nonzero" id="path10515" />
+    </clipPath>
+    <clipPath id="08f9cf523d">
+      <path d="M 113.58984,126.03516 H 374.98828 V 249.03125 H 113.58984 Z m 0,0" clip-rule="nonzero" id="path10518" />
+    </clipPath>
+    <clipPath id="fed11b555f">
+      <path d="M 2.402344,125.97656 H 123.04688 v 123 H 2.402344 Z m 0,0" clip-rule="nonzero" id="path10521" />
+    </clipPath>
+    <clipPath id="69d93284e2">
+      <path d="m 0,126.03125 h 375 v 123 H 0 Z m 0,0" clip-rule="nonzero" id="path10524" />
+    </clipPath>
+  </defs>
+  <path fill="#d01f46" d="M 3.332031,3.3906262 H 119.71094 V 119.76172 H 3.332031 Z m 0,0" fill-opacity="1" fill-rule="evenodd" id="path10529" />
+  <path fill="#ffffff" d="m 28.722656,17.320306 -7.804687,88.726574 h 4.652343 l 0.902344,-10.167974 h 31.148438 l 0.902344,10.167974 h 4.65625 L 55.371094,17.320306 H 50.71875 l 0.632812,7.11329 H 32.742188 L 33.375,17.320306 Z m 3.671875,11.09375 h 19.304688 l 0.84375,9.70704 H 31.550781 Z m -1.191406,13.6875 h 21.6875 l 0.867187,9.73047 H 30.339844 Z m -1.210937,13.70704 h 24.109374 l 0.847657,9.55859 H 29.148438 Z m -1.191407,13.51562 h 26.492188 l 0.789062,9.07422 H 28.011719 Z m -1.152343,13.01953 h 28.800781 l 0.824219,9.58985 H 26.820312 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path10531" />
+  <path fill="#ffffff" d="m 91.660156,31.648436 c -1.027344,3.88672 -1.339844,8.53125 -0.589844,12.50781 1.511719,5.66797 4.941407,10.0625 9.226568,13.70703 0.7539,0.67969 1.60937,1.14453 2.46093,1.58594 v -11.77734 c -2.54687,-0.40625 -4.457029,-2.6875 -5.832029,-4.69532 -2.316406,-3.5664 -3.792969,-7.46484 -5.265625,-11.32812 z m -14.6875,5.13281 c -0.585937,0 -1.207031,0.0234 -1.832031,0.043 3.382813,2.58984 4.441406,6.48828 5.554687,10.16406 1.160157,4.03907 2.609376,7.91407 4.894532,11.25782 4.292968,5.6914 10.792968,8.20312 17.167966,6.375 -5.640622,-2.34769 -9.109372,-7.83988 -11.707029,-12.55863 -2.351562,-3.72265 -3.019531,-8.42578 -6.152343,-11.48047 C 82.605469,38.406246 80,36.777346 76.972656,36.781246 Z m 0.914063,17.03125 c -0.394531,7.27344 2.058593,13.32031 6.46875,18.375 4.671875,5.45313 12.132812,8.23047 18.402341,10.24219 v -11.77734 c -4.011716,-0.0781 -7.660154,-1.41016 -10.742185,-3.26563 -6.089844,-3.69531 -10.417969,-7.9375 -14.128906,-13.57422 z m -8.441407,22.63281 c 5.683594,1.35157 8.339844,5.01172 11.511719,8.82422 2.535157,3.23828 5.902344,5.16407 9.609375,5.82032 4.617188,0.77734 9.011719,0.0586 12.191404,-3.34766 -7.394529,-1.3125 -11.734372,-5.85938 -16.777341,-10.00781 -5.902344,-3.95313 -10.488281,-5.85547 -16.535157,-1.28907 z m 8.417969,11.71875 c 0.667969,3.72657 1.84375,7.23438 3.960938,10.07813 5.832031,6.875004 13.40625,6.750004 20.933591,6.882814 V 93.347656 c -4.777341,1.11719 -10.628904,1.65234 -15.050779,0.57031 -4.035156,-0.82812 -7.074219,-3.21875 -9.84375,-5.75391 z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path10533" />
+  <g clip-path="url(#36e7b29a17)" id="g10537" transform="translate(0,-125.97656)">
+    <path stroke-linecap="butt" transform="matrix(0.75,0,0,0.75,4.5e-6,126.03122)" fill="none" stroke-linejoin="miter" d="M -6e-6,3.61014e-5 V 164.06255 H 164.0625 V 3.61014e-5 H -6e-6" stroke="#ffffff" stroke-width="20" stroke-opacity="1" stroke-miterlimit="4" id="path10535" />
+  </g>
+  <g clip-path="url(#f185a9a3f5)" id="g10541" transform="translate(0,-125.97656)">
+    <path fill="#d01f46" d="M 113.58984,126.03125 H 375.06641 V 249.07812 H 113.58984 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path10539" />
+  </g>
+  <g clip-path="url(#08f9cf523d)" id="g10545" transform="translate(0,-125.97656)">
+    <path stroke-linecap="butt" transform="matrix(0.75,0,0,0.75,113.59078,126.03376)" fill="none" stroke-linejoin="miter" d="M -0.00124545,0.00186524 H 348.53003 V 164.05396 H -0.00124545 Z m 0,0" stroke="#ffffff" stroke-width="26" stroke-opacity="1" stroke-miterlimit="4" id="path10543" />
+  </g>
+  <g clip-path="url(#fed11b555f)" id="g10549" transform="translate(0,-125.97656)">
+    <path stroke-linecap="butt" transform="matrix(0.75,0,0,0.75,2.401992,125.97673)" fill="none" stroke-linejoin="miter" d="M 4.69354e-4,-2.2457e-4 H 160.85985 V 164.06229 H 4.69354e-4 Z m 0,0" stroke="#ffffff" stroke-width="26" stroke-opacity="1" stroke-miterlimit="4" id="path10547" />
+  </g>
+  <g clip-path="url(#69d93284e2)" id="g10553" transform="translate(0,-125.97656)">
+    <path stroke-linecap="butt" transform="matrix(0.75,0,0,0.75,8.97035e-6,126.03122)" fill="none" stroke-linejoin="miter" d="M -1.19605e-5,3.61014e-5 H 500.00002 V 164.06255 H -1.19605e-5 Z m 0,0" stroke="#000000" stroke-width="4" stroke-opacity="1" stroke-miterlimit="4" id="path10551" />
+  </g>
+  <g transform="translate(0,-125.97656)"><text x="126.66" y="197.40" fill="#ffffff" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="36.91px" font-weight="bold">Fluchtleiter</text></g></svg>

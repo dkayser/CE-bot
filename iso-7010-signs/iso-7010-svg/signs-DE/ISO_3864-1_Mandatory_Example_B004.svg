@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="500" zoomAndPan="magnify" viewBox="0 0 375 123.60157" height="164.80209" preserveAspectRatio="xMidYMid" version="1.0" id="svg19778" sodipodi:docname="ISO 3864-1 Mandatory Example B004.svg">
+  <sodipodi:namedview id="namedview19780" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" showgrid="false" />
+  <defs id="defs19420">
+    <clipPath id="81e299fb14">
+      <path d="M 0,125.69922 H 375 V 249.30078 H 0 Z m 0,0" clip-rule="nonzero" id="path19408" />
+    </clipPath>
+    <clipPath id="b810d15ba7">
+      <path d="M 0.0078125,125.69922 H 374.99219 V 249.29687 H 0.0078125 Z m 0,0" clip-rule="nonzero" id="path19411" />
+    </clipPath>
+    <clipPath id="df4e387f6f">
+      <path d="m 126.29297,133.89844 h 240.5 v 107.20312 h -240.5 z m 0,0" clip-rule="nonzero" id="path19414" />
+    </clipPath>
+    <clipPath id="fdb51d2212">
+      <path d="M 9.300781,133.89844 H 116.55078 v 107.25 H 9.300781 Z m 0,0" clip-rule="nonzero" id="path19417" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#81e299fb14)" id="g19424" transform="translate(0,-125.69921)">
+    <path fill="#ffffff" d="M 0,125.69922 H 375.15234 V 249.30078 H 0 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path19422" />
+  </g>
+  <g clip-path="url(#b810d15ba7)" id="g19428" transform="translate(0,-125.69921)">
+    <path stroke-linecap="butt" transform="matrix(0.75,0,0,0.75,0.00795038,125.69847)" fill="none" stroke-linejoin="miter" d="M -1.83839e-4,0.00100134 H 499.97902 V 164.79789 H -1.83839e-4 Z m 0,0" stroke="#000000" stroke-width="8" stroke-opacity="1" stroke-miterlimit="4" id="path19426" />
+  </g>
+  <g clip-path="url(#df4e387f6f)" id="g19432" transform="translate(0,-125.69921)">
+    <path fill="#24578e" d="M 126.29297,133.89844 H 366.66406 V 241.10156 H 126.29297 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path19430" />
+  </g>
+  <g clip-path="url(#fdb51d2212)" id="g19436" transform="translate(0,-125.69921)">
+    <path fill="#24578e" d="m 9.300781,187.52344 c 0,-29.61719 24.007813,-53.625 53.621094,-53.625 29.621094,0 53.628905,24.00781 53.628905,53.625 0,29.61718 -24.007811,53.625 -53.628905,53.625 -29.613281,0 -53.621094,-24.00782 -53.621094,-53.625" fill-opacity="1" fill-rule="nonzero" id="path19434" />
+  </g>
+  <path fill="#ffffff" d="m 69.421875,95.746098 c 0,3.58203 -2.914063,6.496102 -6.496094,6.496102 -0.425781,0 -0.847656,-0.043 -1.265625,-0.125 -0.417968,-0.082 -0.824218,-0.20704 -1.21875,-0.3711 -0.394531,-0.16406 -0.769531,-0.36328 -1.121094,-0.60156 -0.355468,-0.23828 -0.683593,-0.50781 -0.984374,-0.80859 -0.300782,-0.30079 -0.570313,-0.628912 -0.808594,-0.984382 -0.238282,-0.35547 -0.4375,-0.72656 -0.601563,-1.12109 -0.160156,-0.39453 -0.285156,-0.80078 -0.367187,-1.21875 -0.08594,-0.41797 -0.125,-0.83985 -0.128906,-1.26563 0,-3.58203 2.914062,-6.49609 6.496093,-6.49609 3.582031,0 6.496094,2.91406 6.496094,6.49609 m 2.167969,-71.63281 c 1.863281,2.10156 2.78125,4.625 2.511718,6.89453 l -5.992187,44.14453 c -0.515625,3.3711 -2.449219,5.39063 -5.183594,5.39063 -2.730469,0 -4.667969,-2.01563 -5.175781,-5.36719 l -5.996094,-44.15234 c -0.28125,-2.28125 0.613282,-4.79297 2.460938,-6.88282 2.261718,-2.5664 5.519531,-4.09375 8.710937,-4.09375 3.160157,0 6.398438,1.52344 8.660157,4.07032" fill-opacity="1" fill-rule="evenodd" id="path19438" />
+  <g transform="translate(0,-125.69921)"><text x="138.31" y="163.92" fill="#ffffff" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="20.37px" font-weight="bold">Alle Besucher müssen</text></g><g transform="translate(0,-125.69921)"><text x="138.31" y="191.79" fill="#ffffff" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="20.37px" font-weight="bold">sich am Empfang</text></g><g transform="translate(0,-125.69921)"><text x="138.31" y="219.66" fill="#ffffff" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="20.37px" font-weight="bold">anmelden</text></g></svg>

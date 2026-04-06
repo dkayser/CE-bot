@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="500" zoomAndPan="magnify" viewBox="0 0 375 123.60157" height="164.80209" preserveAspectRatio="xMidYMid" version="1.0" id="svg17554" sodipodi:docname="ISO 3864-1 Prohibition Example B003.svg">
+  <sodipodi:namedview id="namedview17556" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" showgrid="false" />
+  <defs id="defs17308">
+    <clipPath id="9c31001c4b">
+      <path d="M 0,125.69922 H 375 V 249.30078 H 0 Z m 0,0" clip-rule="nonzero" id="path17296" />
+    </clipPath>
+    <clipPath id="bea40454fa">
+      <path d="M 0.0078125,125.69922 H 374.99219 V 249.29687 H 0.0078125 Z m 0,0" clip-rule="nonzero" id="path17299" />
+    </clipPath>
+    <clipPath id="34188fe31c">
+      <path d="m 126.29297,133.89844 h 240.5 v 107.20312 h -240.5 z m 0,0" clip-rule="nonzero" id="path17302" />
+    </clipPath>
+    <clipPath id="339546600f">
+      <path d="M 9.300781,133.89844 H 116.55078 v 107.25 H 9.300781 Z m 0,0" clip-rule="nonzero" id="path17305" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#9c31001c4b)" id="g17312" transform="translate(0,-125.69921)">
+    <path fill="#ffffff" d="M 0,125.69922 H 375.15234 V 249.30078 H 0 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path17310" />
+  </g>
+  <g clip-path="url(#bea40454fa)" id="g17316" transform="translate(0,-125.69921)">
+    <path stroke-linecap="butt" transform="matrix(0.75,0,0,0.75,0.00795038,125.69847)" fill="none" stroke-linejoin="miter" d="M -1.83839e-4,0.00100134 H 499.97902 V 164.79789 H -1.83839e-4 Z m 0,0" stroke="#000000" stroke-width="8" stroke-opacity="1" stroke-miterlimit="4" id="path17314" />
+  </g>
+  <g clip-path="url(#34188fe31c)" id="g17320" transform="translate(0,-125.69921)">
+    <path fill="#d01f46" d="M 126.29297,133.89844 H 366.66406 V 241.10156 H 126.29297 Z m 0,0" fill-opacity="1" fill-rule="nonzero" id="path17318" />
+  </g>
+  <path fill="#ffffff" d="m 111.14063,61.800788 c 0,-26.64453 -21.597661,-48.24219 -48.238286,-48.24219 -26.644532,0 -48.242188,21.59766 -48.242188,48.24219 0,26.64453 21.597656,48.242192 48.242188,48.242192 26.640625,0 48.238286,-21.597662 48.238286,-48.242192" fill-opacity="1" fill-rule="evenodd" id="path17322" />
+  <path fill="#000000" d="m 85.238281,41.746098 h -7.449219 v 39.94531 h 7.449219 z m -37.128906,0 h -7.449219 v 39.94531 h 7.449219 z m -8.539063,1.89844 h -5.175781 v 8.95312 h 5.175781 z m -5.722656,-1.08984 h 5.722656 v -1.89844 h 9.628907 v 1.89844 h 27.5 v -1.89844 h 9.628906 v 1.89844 h 6.167969 v 37.84375 h -6.167969 v 2.38281 h -9.628906 v -2.38281 h -27.5 v 2.38281 h -9.628907 v -2.38281 h -6.265624 v -37.84375 z m 0.546875,26.71093 h 5.175781 v -7.24218 h -5.175781 z m 5.175781,-15.57812 h -5.175781 v 7.24609 h 5.175781 z m 0,16.66797 h -5.175781 v 8.95312 h 5.175781 z m 51.933594,-26.71094 h -5.175781 v 8.95312 h 5.175781 z m -5.175781,25.62109 h 5.175781 v -7.24218 h -5.175781 z m 5.175781,-15.57812 h -5.175781 v 7.24609 h 5.175781 z m 0,16.66797 h -5.175781 v 8.95312 h 5.175781 z M 76.699219,43.644538 h -27.5 v 8.95312 h 27.5 z m -27.5,25.62109 h 27.5 v -7.24218 h -27.5 z m 27.5,-15.57812 h -27.5 v 7.24609 h 27.5 z m 0,16.66797 h -27.5 v 8.95312 h 27.5 z m -45.320313,12.91015 h 63.042969 l -1.71875,2.32813 H 33.097656 l -1.71875,-2.32813" fill-opacity="1" fill-rule="evenodd" id="path17324" />
+  <g clip-path="url(#339546600f)" id="g17328" transform="translate(0,-125.69921)">
+    <path fill="#d01f46" d="m 105.73047,187.5 c 0,-23.65234 -19.175782,-42.82813 -42.828126,-42.82813 -2.460938,-0.004 -4.902344,0.20313 -7.328125,0.6211 -2.421875,0.41797 -4.792969,1.04297 -7.109375,1.87109 -2.316406,0.82813 -4.542969,1.85156 -6.683594,3.06641 -2.136719,1.21484 -4.15625,2.60156 -6.054688,4.16797 l 60.425782,60.09375 C 102.13672,207.125 105.73047,197.73437 105.73047,187.5 Z M 29.652344,160.50781 c -5.988282,7.36719 -9.578125,16.75781 -9.578125,26.99219 0,23.65234 19.171875,42.82812 42.828125,42.82812 10.316406,0 19.78125,-3.64843 27.171875,-9.72656 z M 116.50391,187.5 c 0,-29.60547 -24.000004,-53.60156 -53.601566,-53.60156 -29.605469,0 -53.601563,23.99609 -53.601563,53.60156 0,29.60156 23.996094,53.60156 53.601563,53.60156 29.601562,0 53.601566,-24 53.601566,-53.60156" fill-opacity="1" fill-rule="evenodd" id="path17326" />
+  </g>
+  <g transform="translate(0,-125.69921)"><text x="138.31" y="176.78" fill="#ffffff" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="25.73px" font-weight="bold">Notausgang nicht</text></g><g transform="translate(0,-125.69921)"><text x="138.31" y="211.08" fill="#ffffff" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" font-size="25.73px" font-weight="bold">versperren</text></g></svg>
